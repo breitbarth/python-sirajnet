@@ -1,5 +1,6 @@
 # SirajNet
-Using deep complicated NLP to turn your text into my text by arbitrarily swapping words for their synonyms.
+
+This small Python experiment takes a sentence and swaps some words for synonyms at random. Try the same sentence twice or change the odds to see how much of its meaning survives.
 
 # Usage
 ```
